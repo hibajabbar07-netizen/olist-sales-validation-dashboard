@@ -1,6 +1,6 @@
 # Olist Sales Performance and Data Validation Dashboard
 
-![Sales Performance](page1_sales.png)
+![Sales Performance](page1_sales.png.png)
 
 ## Business problem
 
