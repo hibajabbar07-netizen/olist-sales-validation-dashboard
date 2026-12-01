@@ -66,9 +66,10 @@ The 772 paid-but-empty orders explain about 98% of the R$165K gap between paymen
 
 ## Dashboard pages
 
-![Delivery and Reviews](page2_delivery.png)
-![Data Validation](page3_validation.png)
-![Key Insights](page4_insights.png)
+![Sales Performance](page1_sales.png.png)
+![Delivery and Reviews](page2_delivery.png.png)
+![Data Validation](page3_validation.png.png)
+![Key Insights](page4_insights.png.png)
 
 ## Repository contents
 
